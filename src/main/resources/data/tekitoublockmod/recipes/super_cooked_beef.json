@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AA",
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:cooked_beef"
+    }
+  },
+  "result": {
+    "item": "tekitoublockmod:super_cooked_beef",
+    "count": 1
+  }
+}
